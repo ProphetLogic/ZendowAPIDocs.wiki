@@ -22,7 +22,7 @@ You can specify a fixed donation amount from generated links by adding `?amount=
     <button>Donate!</button>
 </a>
 ```
-note that we have appended the query param to the end of the donate URL `https://www.zendowapp.com/donate/12345ABCDE*?amount=25*`
+note that we have appended the query param to the end of the donate URL `https://www.zendowapp.com/donate/12345ABCDE`**`?amount=25`**`
 
 
 
